@@ -5,23 +5,23 @@ class Crabripper < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/qbus00/crabripper/releases/download/v0.1.10/crabripper-macos-arm64.tar.gz"
-      sha256 "228d5ec69f47e769be654b5123d86ff415867371b3e7d6fb97aef81914a2c789"
+      url "https://github.com/qbus00/crabripper/releases/download/v0.1.11/crabripper-macos-arm64.tar.gz"
+      sha256 "343753d3572d741d83842e01be6de71b2cbe64bb2b298af13adefa61bf6d3f13"
     end
     on_intel do
-      url "https://github.com/qbus00/crabripper/releases/download/v0.1.10/crabripper-macos-x86_64.tar.gz"
-      sha256 "47e87f630dc5ab44490b667c7abf8606a6c7f2b55f12ef1566e35fb24872e9d8"
+      url "https://github.com/qbus00/crabripper/releases/download/v0.1.11/crabripper-macos-x86_64.tar.gz"
+      sha256 "6a6e9169416faa45693aff946f1161aad13f0824a45c9c264884fbd482c51521"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qbus00/crabripper/releases/download/v0.1.10/crabripper-linux-arm64.tar.gz"
-      sha256 "38a44bc0f507f8ccaa2f152efb1f07674b965192761a7ebf7f3ba231a5335809"
+      url "https://github.com/qbus00/crabripper/releases/download/v0.1.11/crabripper-linux-arm64.tar.gz"
+      sha256 "4a3cd493db940d16ced36d75d7d082bfaeab617b5eed6a7803be67f9c6592083"
     end
     on_intel do
-      url "https://github.com/qbus00/crabripper/releases/download/v0.1.10/crabripper-linux-amd64.tar.gz"
-      sha256 "c0b5d25b22ad31b82c9a6c7905e5f06b690abe275c45bc15f7d4ac40482e7cf3"
+      url "https://github.com/qbus00/crabripper/releases/download/v0.1.11/crabripper-linux-amd64.tar.gz"
+      sha256 "10a5939c9d33378cf0f543fbc8cd92e4181b67999c7baaf10df016fb9728ed97"
     end
   end
 
